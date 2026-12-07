@@ -74,7 +74,7 @@ A few large pothole peaks would inflate a mean and standard deviation. The **med
 **Requirements:** MATLAB R2018b or later (no toolboxes).
 
 ```bash
-git clone https://github.com/<your-username>/pothole-detection-matlab.git
+git clone https://github.com/Bhavith-18/pothole-detection-matlab.git
 cd pothole-detection-matlab
 ```
 
